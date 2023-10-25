@@ -1,4 +1,4 @@
-### Download
+## Download
 1. Have Minecraft 1.20.2 or later installed (may work on older versions)
 2. Go to code and download zip
 3. Unzip the datapack
