@@ -2,9 +2,14 @@
 1. Have Minecraft 1.20.2 or later installed (may work on older versions)
 2. Go to code/release and download zip
 3. Unzip the datapack
-4. Create a new world with cheats enabled, go to more, click datapacks and put the FALLMON folder inside the folder. If you are using an existing world; go to edit, open world folder then go to datapacks, and put the datapack in there.
+4. See **Creating Worlds**
 5. Enjoy (see wiki for commands)
 ***
+## Creating Worlds
+When creating a world, Cheats must be enabled. Although if you want a normal survival experience only use the command: `/function fallmon:starter` and If you want survival mode: `/function fallmon:modes/enablesurvival`. To activate the datapack: click datapacks and put the FALLMON folder inside the folder.<br>
+_Best Recommended with world type: Wooded Badlands / Badlands / Desert_
+
+If you are using an existing world; go to edit, open world folder then go to datapacks, and put the datapack in there.
 ## Choosing a Pokémon
 When you load into the world insert the command `/function fallmon:starter` to be given two books. One with the information of the data pack and the species.<br>
 _You can click on the species in the book._
