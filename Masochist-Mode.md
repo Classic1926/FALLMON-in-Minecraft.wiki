@@ -1,12 +1,11 @@
 **THIS IS EXTREMELY UNFINISHED, EXPECT CHANGES**<br>
-_Not to be confused with Minecrafts gamemode: Survival_<br>
 
-Survival mode is a increased difficulty datapack that has multiple changes to the game.<br>
+Masochist mode is a increased difficulty datapack that has multiple changes to the game.<br>
 This is usually more effective in Hardcore mode.<br>
 
 ## Commands
-To enable: `/function fallmon:modes/enablesurvival`<br>
-To disable: `/function fallmon:modes/disablesurvival`<br>
+To enable: `/function fallmon:modes/enablemasochist`<br>
+To disable: `/function fallmon:modes/disablemasochist`<br>
 
 ## Changes
 ### [Present in b1.1.1 and later](https://github.com/ClassicBoost/FALLMON-Data-Pack/releases/tag/beta-1.1.1)
