@@ -2,6 +2,7 @@ As of the moment there are a total of 38 species.
 There is a [spreadsheet](https://docs.google.com/spreadsheets/d/1cS_MrS5su1hSsvEHfmpC2ftHzepLYpb0xJw6kD5Y58w/edit?usp=sharing) with the modifiers (Although it was made after the first 6 was created. They are missing info.
 
 ***
+# Pokémon Mystery Dungeon Red/Blue/DX
 ## Bulbasaur
 ## Charmander
 ## Squirtle
@@ -16,6 +17,7 @@ There is a [spreadsheet](https://docs.google.com/spreadsheets/d/1cS_MrS5su1hSsvE
 ## Torchic
 ## Mudkip
 ***
+# PMD2 (EoS/EoD/EoT)
 ## Volpix
 ## Phanpy
 ## Turtwig
@@ -24,6 +26,7 @@ There is a [spreadsheet](https://docs.google.com/spreadsheets/d/1cS_MrS5su1hSsvE
 ## Shinx
 ## Riolu
 ***
+# Adventure Squads
 ## Wooper
 ## Azurill
 ## Growlithe
@@ -34,13 +37,16 @@ There is a [spreadsheet](https://docs.google.com/spreadsheets/d/1cS_MrS5su1hSsvE
 ## Elekid
 ## Pachirisu
 ***
+# Gates to Infinity
 ## Snivy
 ## Tepig
 ## Oshawott
 ## Axew
 ***
+# Pokémon Super Mystery Dungeon
 ## Chespin
 ## Fennekin
 ## Froakie
 ***
+# Extras
 ## Rattata
