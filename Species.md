@@ -27,7 +27,8 @@ There is a [spreadsheet](https://docs.google.com/spreadsheets/d/1cS_MrS5su1hSsvE
 ## Riolu
 ***
 # Adventure Squads
-## Wooper
+Yes, that is a game apparently, Still gonna include it for more options.
+## [Wooper](https://twitter.com/CEOofIsaac/status/1714976178845438199)
 ## Azurill
 ## Growlithe
 ## Teddiursa
@@ -49,4 +50,4 @@ There is a [spreadsheet](https://docs.google.com/spreadsheets/d/1cS_MrS5su1hSsvE
 ## Froakie
 ***
 # Extras
-## [Rattata](https://twitter.com/CEOofIsaac/status/1714976178845438199)
+## [Rattata](https://twitter.com/Schmeckeld0rf/status/1717640756272255007)
