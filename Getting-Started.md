@@ -25,4 +25,4 @@ Radiation will naturally decrease by 25 every 6000 ingame ticks.
 > 600-999 (Skin is Decaying) - Weakness 4, Mining Fatigued, Hunger 2, Slowness 3<br>
 > 1000 (Decaying) - Weakness 4, Mining Fatigued, Hunger 5, Slowness 3, Nausea, Damage over time.<br>
 
-**_Survival Mode disables natural radiation decreasement!_**
+**_Masochist Mode disables natural radiation decreasement!_**
