@@ -2,7 +2,10 @@
 _Not to be confused with Minecrafts gamemode: Survival_<br>
 
 Survival mode is a increased difficulty datapack that has multiple changes to the game.<br>
-This is usually more effective in Hardcore mode.
+This is usually more effective in Hardcore mode.<br>
+
+To enable: `/function fallmon:modes/enablesurvival`<br>
+To disable: `/function fallmon:modes/disablesurvival`<br>
 
 ## Changes
 ### Present in b1.1.1 and later
