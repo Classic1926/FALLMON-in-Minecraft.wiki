@@ -49,4 +49,4 @@ There is a [spreadsheet](https://docs.google.com/spreadsheets/d/1cS_MrS5su1hSsvE
 ## Froakie
 ***
 # Extras
-## Rattata
+## [Rattata](https://twitter.com/CEOofIsaac/status/1714976178845438199)
