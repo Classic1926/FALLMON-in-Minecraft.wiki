@@ -7,6 +7,7 @@
 
 `/function fallmon:species/loadspecies` To reload the species.<br>
 `/function fallmon:species/selection/` Select a available species.<br>
-### Debug Functions
+
+_**Debug Functions**_
 `/function fallmon:gamedata/creativemode/addrads` Gives yourself 50 rads<br>
 `/function fallmon:gamedata/creativemode/clearrads` Removes all rads<br>
