@@ -9,7 +9,7 @@ To enable: `/function fallmon:modes/enablesurvival`<br>
 To disable: `/function fallmon:modes/disablesurvival`<br>
 
 ## Changes
-### Present in b1.1.1 and later
+### [Present in b1.1.1 and later](https://github.com/ClassicBoost/FALLMON-Data-Pack/releases/tag/beta-1.1.1)
 * Always thundering (meaning thunder can strike, rain may exist, monsters spawn)
 * Radiation does not decrease naturally (other than temp radiation)
 * Max radiation can kill.
