@@ -1,10 +1,10 @@
 **These will only work if cheats are enabled!**
 ***
 `/function fallmon:starter` To start.<br>
-_After b1.1.2_
+_After b1.1.2_<br>
 `/function fallmon:modes/enablemasochist` Enables Survival Mode.<br>
 `/function fallmon:modes/disablemasochist` Disables Survival Mode.<br>
-_Before b1.1.2_
+_Before b1.1.2_<br>
 `/function fallmon:modes/enablesurvival` Enables Survival Mode.<br>
 `/function fallmon:modes/disablesurvival` Disables Survival Mode.<br>
 ***
