@@ -6,7 +6,6 @@ There is a [spreadsheet](https://docs.google.com/spreadsheets/d/1cS_MrS5su1hSsvE
 ## Charmander
 ## Squirtle
 ## Pikachu
-## Rattata
 ## Psyduck
 ## Cubone
 ## Eevee
@@ -44,3 +43,4 @@ There is a [spreadsheet](https://docs.google.com/spreadsheets/d/1cS_MrS5su1hSsvE
 ## Fennekin
 ## Froakie
 ***
+## Rattata
