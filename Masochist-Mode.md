@@ -12,7 +12,8 @@ To disable: `/function fallmon:modes/disablemasochist`<br>
 * Always thundering (meaning thunder can strike, rain may exist, monsters spawn)
 * Radiation does not decrease naturally (other than temp radiation)
 * Max radiation can kill.
-* Villagers are removed
+* Villagers are removed<br>
+![](https://cdn.discordapp.com/attachments/1161227709867905126/1167252129895948329/villager_death.gif?ex=654d7342&is=653afe42&hm=b3287389e2615ada6a58bfebfc7872dd426063da1fa6bc69872ab148fed071ba&)
 ### Present in b1.1.2 and later
 * Shields are removed
 * No automatic Unbreaking 3
