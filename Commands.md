@@ -2,11 +2,15 @@
 ***
 `/function fallmon:starter` To start.<br>
 _After b1.1.2_<br>
-`/function fallmon:modes/enablemasochist` Enables Survival Mode.<br>
-`/function fallmon:modes/disablemasochist` Disables Survival Mode.<br>
+`/function fallmon:modes/masochist/enable` Enables Masochist Mode.<br>
+`/function fallmon:modes/masochist/disable` Disables Masochist Mode.<br>
+
+`/function fallmon:modes/isolation/enable` Enables Isolation Mode.<br>
+`/function fallmon:modes/isolation/disable` Disables Isolation Mode.<br>
+`/function fallmon:modes/isolation/true` Enables True Isolation Mode.<br>
 _Before b1.1.2_<br>
-`/function fallmon:modes/enablesurvival` Enables Survival Mode.<br>
-`/function fallmon:modes/disablesurvival` Disables Survival Mode.<br>
+`/function fallmon:modes/enablesurvival` Enables Masochist Mode.<br>
+`/function fallmon:modes/disablesurvival` Disables Masochist Mode.<br>
 ***
 
 `/function fallmon:species/loadspecies` To reload the species.<br>
