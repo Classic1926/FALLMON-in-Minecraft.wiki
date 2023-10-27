@@ -1,1 +1,1 @@
-Link: TBA
+Link: https://github.com/ClassicBoost/FALLMON-Data-Pack/releases
