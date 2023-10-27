@@ -4,8 +4,8 @@ Masochist mode is a increased difficulty datapack that has multiple changes to t
 This is usually more effective in Hardcore mode.<br>
 
 ## Commands
-To enable: `/function fallmon:modes/enablemasochist`<br>
-To disable: `/function fallmon:modes/disablemasochist`<br>
+To enable: `/function fallmon:modes/masochist/enable`<br>
+To disable: `/function fallmon:modes/masochist/disable`<br>
 
 ## Changes
 ### [Present in b1.1.1 and later](https://github.com/ClassicBoost/FALLMON-Data-Pack/releases/tag/beta-1.1.1)
