@@ -6,7 +6,7 @@
 5. Enjoy (see wiki for commands)
 ***
 ## Creating Worlds
-When creating a world, Cheats must be enabled. Although if you want a normal survival experience only use the command: `/function fallmon:starter` and If you want Masochist mode: `/function fallmon:modes/enablemasochist` (or if in b1.1.1 or earlier: `/function fallmon:modes/enablesurvival`). To activate the datapack: click datapacks and put the FALLMON folder inside the folder.<br>
+When creating a world, Cheats must be enabled. Although if you want a normal survival experience only use the command: `/function fallmon:starter` and If you want Masochist mode: `/function fallmon:modes/masochist/enable` (or if in b1.1.1 or earlier: `/function fallmon:modes/enablesurvival`). To activate the datapack: click datapacks and put the FALLMON folder inside the folder.<br>
 _Best Recommended with world type: Wooded Badlands / Badlands / Desert_
 
 If you are using an existing world; go to edit, open world folder then go to datapacks, and put the datapack in there.
