@@ -42,6 +42,6 @@ FALLMONIAN is a extremely difficult challenge which is enabled by turning every 
 To enable: `/function fallmon:modes/masochist/enable`<br>
 To disable: `/function fallmon:modes/masochist/disable`<br>
 ## Isolation
-To enable: '/function fallmon:modes/isolation/enable'<br>
-To disable: '/function fallmon:modes/isolation/disable'<br>
-True mode: '/function fallmon:modes/isolation/true'<br>
+To enable: `/function fallmon:modes/isolation/enable`<br>
+To disable: `/function fallmon:modes/isolation/disable`<br>
+True mode: `/function fallmon:modes/isolation/true`<br>
