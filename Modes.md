@@ -33,7 +33,7 @@ _Best Recommended with world type: Wooded Badlands / Badlands / Desert / Old Tai
 ![](https://cdn.discordapp.com/attachments/905213619212525609/1167699641207361606/2023-10-28_01.41.07.png?ex=654f1409&is=653c9f09&hm=b50c5714bff9a12b22360fb2eec15ea1b1937ed37814a4eef20d14f109b7928d&)
 FALLMONIAN is a extremely difficult challenge which is enabled by turning every other mode on and setting Isolation to true. Not for the faith of heart.
 ## Changes
-### Present in b1.1.3 and later
+### Present in b1.2 and later
 * Everything from Masochist mode.
 * Everything from True mode Isolation.
 * Health regen is always enabled.
