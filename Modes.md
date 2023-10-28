@@ -20,7 +20,8 @@ This is usually more effective in Hardcore mode.<br>
 * Water can inflict poison
 # Isolation
 Isolation mode has two modes, Normal Isolation and True Isolation. Normal Isolation removes anything that is sentient (including zombies and skeletons). True isolation removes every single creature besides the player(s).<br>
-While true mode isolation may not seem bad as you have no mobs to worry about, one of your main source of foods is no longer an option, which can result to farming.
+While true mode isolation may not seem bad as you have no mobs to worry about, one of your main source of foods is no longer an option, which can result to farming.<br>
+
 _Best Recommended with world type: Wooded Badlands / Badlands / Desert / Old Taiga / Mountains_
 ## Changes
 ### Present in b1.1.2 and later
