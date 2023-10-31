@@ -1,5 +1,5 @@
 As of the moment there are a total of 38 species.
-There is a [spreadsheet](https://docs.google.com/spreadsheets/d/1cS_MrS5su1hSsvEHfmpC2ftHzepLYpb0xJw6kD5Y58w/edit?usp=sharing) with the modifiers (Although it was made after the first 6 was created. They are missing info.
+There is a [spreadsheet](https://docs.google.com/spreadsheets/d/1aouW89tdSdroAyYKoA4rbrziBnS1JW-_sim2crJuR7g/edit?usp=sharing) with the modifiers (Although it was made after the first 6 was created. They are missing info.
 
 ***
 # Pokémon Mystery Dungeon Red/Blue/DX
