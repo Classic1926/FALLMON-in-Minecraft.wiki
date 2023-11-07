@@ -9,7 +9,3 @@ A. Cheats has to be turned on because apparently there is no way to allow that f
 
 ### Q. Will you include every single species?
 A. 720 of them, no. It might never be finished
-
-### Q. Sex update when?
-A. Yes.<br>
-Schmeckeldorf, no. we aren't lol<br>
