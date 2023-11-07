@@ -15,7 +15,7 @@ When you load into the world insert the command `/function fallmon:starter` to b
 _You can click on the species in the book._
 ## Radiation
 Your radiation level can increase by getting too close to zombies, or by standing in water. (more will be added).<br>
-Radiation will naturally decrease by 25 every 6000 ingame ticks.
+Radiation will naturally decrease by 25 every 6000 ingame ticks.<br>Using a diamond hoe will reduce 25 radiation if highlighted (50 in Masochist Mode)
 > **Radiation Levels**<br>
 > 0-49 (Perfectly Fine)<br>
 > 50-149 (Fine) - Natural health regen stops<br>
