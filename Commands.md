@@ -19,3 +19,4 @@ _Before b1.1.2_<br>
 _**Debug Functions**_<br>
 `/function fallmon:gamedata/creativemode/addrads` Gives yourself 50 rads<br>
 `/function fallmon:gamedata/creativemode/clearrads` Removes all rads<br>
+`/scoreboard objectives setdisplay sidebar stuffIguess` Shows debug information<br>
