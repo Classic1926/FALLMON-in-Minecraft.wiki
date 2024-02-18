@@ -1,3 +1,5 @@
+# v2
+# Legacy
 **These will only work if cheats are enabled!**
 ***
 `/function fallmon:starter` To start.<br>
