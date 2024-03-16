@@ -1,5 +1,6 @@
+_This information is only for the legacy version and may be outdated with the 1.20.4 version_
 ## Download
-1. Have Minecraft 1.20.2 or later installed (may work on older versions)
+1. Have Minecraft 1.20.2 Frabic installed (because for some reason it doesn't work properly in normal vanilla)
 2. Go to code/release and download zip
 3. Unzip the datapack
 4. See **Creating Worlds**
