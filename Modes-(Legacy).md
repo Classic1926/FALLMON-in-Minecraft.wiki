@@ -16,8 +16,8 @@ This is usually more effective in Hardcore mode.<br>
 * No automatic Unbreaking 3
 * Natural health regen effect still applies until 600 instead of 50.
 ### Unused changes
-* Natural radiation decrease set to 25 instead of 150 (Nat is now 25)
-* Water can inflict poison
+* Natural radiation decrease set to 25 instead of 150 _(Because natural is now 25 and it's disabled regardless)_
+* Water can inflict poison _(No need to make water worse then it already is)_
 # Isolation
 Isolation mode has two modes, Normal Isolation and True Isolation. Normal Isolation removes anything that is sentient (including zombies and skeletons). True isolation removes every single creature besides the player(s).<br>
 While true mode isolation may not seem bad as you have no mobs to worry about, one of your main source of foods is no longer an option, which can result to farming.<br>
