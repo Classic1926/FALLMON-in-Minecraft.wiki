@@ -1,7 +1,7 @@
 ### Q. Will there be a bedrock version?
 A. Maybe.
 
-### Q. Will there be moves?
+### Q. Will there be a discord server?
 A. It's likely in the future, but at the moment no.
 
 ### Q. Why is cheats required, can't you just give the starter kit when loading in?
