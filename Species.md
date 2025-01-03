@@ -1,9 +1,9 @@
 As of the moment there are a total of 37 (many are missing).
 ***
 # Pokémon Mystery Dungeon Red/Blue/DX
-## Bulbasaur (Not Added)
-## Charmander (Not Added)
-## Squirtle (Not Added)
+## Bulbasaur
+## Charmander
+## Squirtle
 ## Pikachu
 * Health: 18
 * Movement: x1.5
@@ -11,36 +11,36 @@ As of the moment there are a total of 37 (many are missing).
 * Attack Damage: 2.15
 * Attack Speed: 4 (Unchanged)
 * Attack Knockback: 0 (Unchanged)
-## Psyduck (Not Added)
-## Cubone (Not Added)
-## Eevee (Not Added)
-## Machop (Not Added)
-## Chikorita (Not Added)
-## Cyndaquil (Not Added)
-## Treecko (Not Added)
-## Torchic (Not Added)
-## Mudkip (Not Added)
+## Psyduck
+## Cubone
+## Eevee
+## Machop
+## Chikorita
+## Cyndaquil
+## Treecko
+## Torchic
+## Mudkip
 ***
 # PMD2 (EoS/EoD/EoT)
-## Volpix (Not Added)
-## Phanpy (Not Added)
-## Turtwig (Not Added)
-## Chimchar (Not Added)
-## Piplup (Not Added)
-## Shinx (Not Added)
-## Riolu (Not Added)
+## Volpix
+## Phanpy
+## Turtwig
+## Chimchar
+## Piplup
+## Shinx
+## Riolu
 ***
 # Adventure Squads
-Yes, that is a game apparently, Still gonna include it for more options.
-## Wooper (Not Added)
-## Azurill (Not Added)
-## Growlithe (Not Added)
-## Teddiursa (Not Added)
-## Buneary (Not Added)
-## Togepi (Not Added)
-## Mareep (Not Added)
-## Elekid (Not Added)
-## Pachirisu (Not Added)
+Yes, that is a game, Still gonna include it for more options.
+## Wooper
+## Azurill
+## Growlithe
+## Teddiursa
+## Buneary
+## Togepi
+## Mareep
+## Elekid
+## Pachirisu
 ***
 # Gates to Infinity
 ## Snivy
@@ -73,6 +73,6 @@ Yes, that is a game apparently, Still gonna include it for more options.
 * Attack Knockback: 0 (Unchanged)
 ***
 # Pokémon Super Mystery Dungeon
-## Chespin (Not Added)
-## Fennekin (Not Added)
-## Froakie (Not Added)
+## Chespin
+## Fennekin
+## Froakie
