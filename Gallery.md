@@ -1,21 +1,19 @@
 # Ingame screenshots
 ## Classic1926
 First instance of the datapack<br>
-![](https://cdn.discordapp.com/attachments/930662315706163241/1171331098270257152/2023-10-23_19.04.31.png?ex=661e1698&is=660ba198&hm=a898a1543fd0001f862ec6e9ab1735667fda418abf0c38713bb1c78299927d56&)
+![](https://media.discordapp.net/attachments/930662315706163241/1171331098270257152/2023-10-23_19.04.31.png?ex=6889b798&is=68886618&hm=6637989128186cf02a269fc5d40b6f1d10281e5518e6b7a328e827b5c5af063c&=&format=webp&quality=lossless&width=996&height=528)<br>
 Tepig is too op<br>
-![](https://cdn.discordapp.com/attachments/1161227709867905126/1167252849651105905/Screenshot_4528.png?ex=654d73ed&is=653afeed&hm=0582e747e07b0545fe387d1fdb5133f68e2948f004e8b28028e3e14393828e2a&)
+![](https://cdn.discordapp.com/attachments/1161227709867905126/1167252849651105905/Screenshot_4528.png?ex=654d73ed&is=653afeed&hm=0582e747e07b0545fe387d1fdb5133f68e2948f004e8b28028e3e14393828e2a&)<br>
 Decaying in hell<br>
-![](https://cdn.discordapp.com/attachments/930662315706163241/1171329965388730428/2023-11-05_22.27.59.png?ex=661e158a&is=660ba08a&hm=99d9c3375c87faecb994a6679fffe429871be787dfe1b623f58e267f96d772e1&)
+![](https://media.discordapp.net/attachments/930662315706163241/1171329965388730428/2023-11-05_22.27.59.png?ex=6889b68a&is=6888650a&hm=4dc23591f3b272f2be9922c719abb50047e6d1c6bb905c8cd4571cf2228f77ec&=&format=webp&quality=lossless&width=996&height=528)<br>
 I have to bridge across, I'm not a fire type<br>
-![](https://cdn.discordapp.com/attachments/930662315706163241/1171331442408697906/2023-11-05_21.29.32.png?ex=661e16ea&is=660ba1ea&hm=a39361fa40a8a07e05e33bd770e0862dcf26b72058dfc53f749e7d0d4923c354&)
+![](https://media.discordapp.net/attachments/930662315706163241/1171331442408697906/2023-11-05_21.29.32.png?ex=6889b7ea&is=6888666a&hm=ccbee7f87fc63c385ea47fb9c6c9040c8c53003d9c50f5b01f94266d4007f3d2&=&format=webp&quality=lossless&width=996&height=528)<br>
 First Time beating the Ender Dragon<br>
-![](https://cdn.discordapp.com/attachments/930662315706163241/1171330196754944010/2023-11-05_23.30.01.png?ex=661e15c1&is=660ba0c1&hm=883ad196c4edc77b15ef038c484327652f93cfbd66760757f0d7ac7734197d4e&)
+![](https://media.discordapp.net/attachments/930662315706163241/1171330196754944010/2023-11-05_23.30.01.png?ex=6889b6c1&is=68886541&hm=bf1ff2aca4aed481a873e3c77408e789b5389006b1f24a3f0474457ef8a569ba&=&format=webp&quality=lossless&width=996&height=528)<br>
 Us three!<br>
-![](https://cdn.discordapp.com/attachments/930662315706163241/1171330639979630642/2023-10-28_19.24.34.png?ex=655c49aa&is=6549d4aa&hm=b78c36a6d9dc776a730249c09b64843d7537ed1f22a03c58ca970c0a430e4daf&)
-![](https://cdn.discordapp.com/attachments/930662315706163241/1171330945538850866/2023-11-05_23.43.16.png?ex=655c49f3&is=6549d4f3&hm=49c2e9fc64300e321c7f9ebd4e8cc1e453724ad71d3d0a644ca3b5cfe88ca2c4&)
+![](https://media.discordapp.net/attachments/930662315706163241/1171330639979630642/2023-10-28_19.24.34.png?ex=6889b72a&is=688865aa&hm=98f4e14487ea06b38040bdf6097042948959272b2993465f0c7240906228a6f9&=&format=webp&quality=lossless&width=996&height=528)<br>
 CSGO Reference<br>
-![](https://cdn.discordapp.com/attachments/930662315706163241/1171331209708703744/2023-10-28_14.46.52.png?ex=655c4a32&is=6549d532&hm=7f2f0c064cb0048ffe83e52a4df64408a2991c95401abeb375f1d2cf577e782b&)
-![](https://cdn.discordapp.com/attachments/930662315706163241/1171331701335658607/2023-11-05_19.49.25.png?ex=655c4aa7&is=6549d5a7&hm=c3faed8602202702768f844d97d865e67533b3ac63ae9e5630d57e9e8f5b56ca&)
+![](https://media.discordapp.net/attachments/930662315706163241/1171331209708703744/2023-10-28_14.46.52.png?ex=6889b7b2&is=68886632&hm=b6869326edc6318a1dc3124ec0a39c07a023e5709e8ecaf713939b758f163d0c&=&format=webp&quality=lossless)<br>
 ## Schmeckeldorf
 when getting buried alive ~(by a snivy)~
 ![](https://cdn.discordapp.com/attachments/1161227709867905126/1171331694217932830/2023-10-25_16.35.02.png?ex=655c4aa6&is=6549d5a6&hm=1a36bef1b09d9f2373f5d7d4b564bbff60f38a156922fbf3d7c951aab522bf71&)
