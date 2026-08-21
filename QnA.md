@@ -1,11 +1,11 @@
 ### Q. Will there be a bedrock version?
-A. Maybe.
+A. Probably not.
 
 ### Q. Will there be a discord server?
 A. It's likely in the future, but at the moment no.
 
 ### Q. Why is cheats required, can't you just give the starter kit when loading in?
-A. Cheats has to be turned on because apparently there is no way to allow that function without the use of cheats (to my knowledge), and yes while being given starter kit when loading in would be nice but there would cause some problems, clicking on species will force the player to use that command and if you are doing this multiplayer, if a player joins in they would straight up be stuck.
+A. Cheats has to be turned on because apparently there is no way to use functions without cheats being turned on (to my knowledge) and with how the datapack was made it would be impossible to get past the species selection as selecting them uses a command.
 
 ### Q. Will you include every single species?
-A. 720 of them, no. It might never be finished
+A. As of 2025 there is a total of 1025 of them, so no. If I were the datapack will never be finished even if we were to not include some of them (like legendaries, mythicals, etc)
